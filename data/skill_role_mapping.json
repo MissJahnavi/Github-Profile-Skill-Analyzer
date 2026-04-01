@@ -1,0 +1,65 @@
+{
+  "roles": {
+    "ML / AI Engineer": {
+      "skills": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "Keras", "NumPy", "Pandas", "Jupyter", "Machine Learning", "Deep Learning", "NLP", "Computer Vision", "CUDA", "R", "Julia"],
+      "weight": 1.0
+    },
+    "Data Scientist": {
+      "skills": ["Python", "R", "Pandas", "NumPy", "Scikit-learn", "Statistics", "Matplotlib", "Seaborn", "Tableau", "SQL", "Jupyter", "SciPy", "Statsmodels"],
+      "weight": 1.0
+    },
+    "Data Engineer": {
+      "skills": ["Python", "Spark", "Hadoop", "Kafka", "Airflow", "SQL", "PostgreSQL", "MySQL", "MongoDB", "Redis", "ETL", "Databricks", "dbt", "Scala"],
+      "weight": 1.0
+    },
+    "Backend Developer": {
+      "skills": ["Python", "Node.js", "Java", "Go", "Rust", "Flask", "Django", "FastAPI", "Express", "Spring", "PostgreSQL", "MySQL", "MongoDB", "Redis", "REST", "GraphQL", "gRPC"],
+      "weight": 1.0
+    },
+    "Frontend Developer": {
+      "skills": ["JavaScript", "TypeScript", "React", "Vue", "Angular", "HTML", "CSS", "SCSS", "Tailwind", "Next.js", "Nuxt", "Redux", "Webpack", "Vite", "Figma"],
+      "weight": 1.0
+    },
+    "Full Stack Developer": {
+      "skills": ["JavaScript", "TypeScript", "React", "Node.js", "Python", "PostgreSQL", "MongoDB", "HTML", "CSS", "REST", "Docker", "Git"],
+      "weight": 1.0
+    },
+    "DevOps / Cloud Engineer": {
+      "skills": ["Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "GitHub Actions", "CI/CD", "AWS", "GCP", "Azure", "Linux", "Bash", "Python", "Prometheus", "Grafana"],
+      "weight": 1.0
+    },
+    "Mobile Developer": {
+      "skills": ["Swift", "Kotlin", "Dart", "Flutter", "React Native", "iOS", "Android", "Objective-C", "Java", "Firebase"],
+      "weight": 1.0
+    },
+    "Security Engineer": {
+      "skills": ["Python", "C", "C++", "Cryptography", "Network Security", "Penetration Testing", "OWASP", "Burp Suite", "Metasploit", "Linux", "Bash"],
+      "weight": 1.0
+    },
+    "Systems / Embedded Engineer": {
+      "skills": ["C", "C++", "Rust", "Assembly", "Linux", "RTOS", "Embedded", "Arduino", "Raspberry Pi", "FPGA", "Verilog", "VHDL"],
+      "weight": 1.0
+    },
+    "Blockchain Developer": {
+      "skills": ["Solidity", "Rust", "JavaScript", "TypeScript", "Web3", "Ethereum", "Smart Contracts", "DeFi", "IPFS", "Hardhat", "Truffle"],
+      "weight": 1.0
+    },
+    "Game Developer": {
+      "skills": ["C++", "C#", "Unity", "Unreal Engine", "Python", "Lua", "OpenGL", "Vulkan", "DirectX", "Game Design", "Blender"],
+      "weight": 1.0
+    }
+  },
+  "skill_categories": {
+    "Programming Languages": ["Python", "JavaScript", "TypeScript", "Java", "C", "C++", "C#", "Go", "Rust", "Swift", "Kotlin", "Ruby", "PHP", "Scala", "R", "Julia", "Dart", "Elixir", "Haskell", "Lua", "Perl", "MATLAB", "Objective-C", "Solidity", "Assembly", "Bash", "Shell"],
+    "ML / AI": ["TensorFlow", "PyTorch", "Scikit-learn", "Keras", "Pandas", "NumPy", "SciPy", "Jupyter", "Machine Learning", "Deep Learning", "NLP", "Computer Vision", "CUDA", "Hugging Face", "LangChain", "OpenAI", "Reinforcement Learning", "Statsmodels", "Seaborn", "Matplotlib", "XGBoost", "LightGBM"],
+    "Backend": ["Flask", "Django", "FastAPI", "Express", "Spring", "Rails", "Laravel", "Node.js", "REST", "GraphQL", "gRPC", "PostgreSQL", "MySQL", "MongoDB", "SQLite", "Redis", "Elasticsearch", "Kafka", "RabbitMQ", "Nginx", "Apache", "Celery"],
+    "Frontend": ["React", "Vue", "Angular", "Next.js", "Nuxt", "Svelte", "HTML", "CSS", "SCSS", "Sass", "Tailwind", "Bootstrap", "Material UI", "Redux", "Webpack", "Vite", "Babel", "jQuery", "Three.js", "D3.js"],
+    "Cloud / DevOps": ["Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "GitHub Actions", "CI/CD", "AWS", "GCP", "Azure", "Linux", "Prometheus", "Grafana", "Helm", "ArgoCD", "CircleCI", "Travis CI", "Vagrant"],
+    "Tools & Others": ["Git", "GitHub", "GitLab", "Figma", "Postman", "Swagger", "Jira", "Confluence", "VS Code", "Vim", "Jupyter", "Databricks", "Spark", "Hadoop", "Airflow", "dbt", "Tableau", "Power BI", "Firebase", "Supabase", "Vercel", "Netlify"]
+  },
+  "experience_thresholds": {
+    "Beginner": {"max_repos": 10, "max_stars": 20, "max_forks": 10},
+    "Intermediate": {"max_repos": 40, "max_stars": 200, "max_forks": 100},
+    "Advanced": {"max_repos": 999, "max_stars": 99999, "max_forks": 99999}
+  }
+}
