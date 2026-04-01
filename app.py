@@ -502,7 +502,7 @@ st.markdown("""
     <span class="hero-badge-dot"></span>LIVE &nbsp;·&nbsp; GITHUB REST API v3
   </div>
   <div class="hero-eyebrow">◈ &nbsp; Developer Intelligence Platform</div>
-  <h1 class="hero-title">Dev<span>Scope</span></h1>
+  <h1 class="hero-title">Git<span>Insight</span></h1>
   <p class="hero-sub">
     Analyze any GitHub profile. Get skill maps, experience levels,
     repo quality scores, and career role recommendations — instantly.
